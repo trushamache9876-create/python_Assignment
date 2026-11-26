@@ -1,0 +1,5 @@
+text =input("enter a string")
+char =input("enter a character")
+index =text.find(char)
+print(text)
+print(index)

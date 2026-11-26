@@ -1,0 +1,1 @@
+ print("The string does not contain only digits.")

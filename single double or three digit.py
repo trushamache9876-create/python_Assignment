@@ -1,0 +1,5 @@
+num = abs(int(input("Enter an integer: ")))
+if num < 10: print("Single digit")
+elif num < 100: print("Double digit")
+elif num < 1000: print("Three digit")
+else: print("More than three digits")
